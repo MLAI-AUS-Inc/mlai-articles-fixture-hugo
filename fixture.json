@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "framework": "hugo",
+  "sandbox": true,
+  "output_dir": "public",
+  "source_files": [
+    "hugo.toml",
+    "content/_index.md",
+    "layouts/index.html"
+  ],
+  "deploy_host": "github-pages",
+  "repository_prefix": "mlai-articles-fixture-"
+}
