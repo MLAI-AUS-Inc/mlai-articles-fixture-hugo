@@ -1,0 +1,52 @@
+---
+title: "A beginner's guide to fast Hugo websites for Australian not-for-profits"
+seo_title: "Fast Hugo websites for Australian not-for-profits"
+description: "Try Hugo with a neighbourhood house timetable. Check whether residents can find Saturday’s hours on a phone and whether another volunteer can publish a change."
+date: "2026-12-26"
+byline: {"name": "Sam Donegan", "role": "Founder"}
+cover: {"url": "images/neighbourhood-house-volunteers-check-saturday-hours-on-their.jpg", "alt": "Neighbourhood house volunteers check Saturday hours on their Hugo website on a phone.", "caption": "", "width": 1200, "height": 630}
+---
+<h2>Quick answers</h2>
+<h3>Can we try Hugo without changing our current website?</h3>
+<p>Yes. Make a timetable in a new Hugo project and preview it on your computer. To test it online, publish it to a separate trial site at a host-provided address. Leave your existing domain pointing to the current site. Show the trial site to two residents before you decide.</p>
+<h3>How can we tell if the timetable is fast enough on a phone?</h3>
+<p>Open the public timetable on mobile data and look for Saturday’s hours. If you have to wait for a poster or zoom in to read it, put the hours in ordinary page text and try again.</p>
+<h3>Could another volunteer update the hours while the builder is away?</h3>
+<p>Ask another volunteer to publish a holiday opening time using a short handover note. Include the timetable filename, the steps to preview and publish a change, and who manages account access.</p>
+<h2>What happens when someone opens a Hugo page?</h2>
+<p>When a resident checks whether the neighbourhood house is open on Saturday, the host sends a page Hugo has already built. Hugo combines the volunteer’s timetable text with the site’s design ahead of time, so the host doesn’t have to assemble the page when someone visits. That’s what ‘static’ means here.</p>
+<p>Hugo is worth a trial if your not-for-profit’s site mostly shares information people come to read and someone on your team can reliably edit, preview and publish a timetable change. Start with the timetable and check how easily a resident can find Saturday’s hours on a phone.</p>
+<h2>Choose a job for the page and someone to maintain it</h2>
+<p>If residents mainly want to know when the house opens on Saturday, use the timetable to answer that question. If you list classes too, tell residents how to reserve a place. Link to your group’s booking service if it already uses one.</p>
+<p>Hugo’s official quick start assumes you’re comfortable typing commands into a terminal. Someone else can handle the setup, but before choosing a design, ask the volunteer who normally updates the hours to change a line on a trial page and check it in their browser. See which parts of a routine edit they need help with.</p>
+<p>At Hugo Fixture, we build fast Hugo websites for Australian not-for-profits. Whether a volunteer or a specialist builds yours, decide who will publish next term’s timetable before you move the rest of the site.</p>
+<p><img src="images/a-hand-updates-saturday-opening-hours-and-class-booking-deta.jpg" alt="A hand updates Saturday opening hours and class booking details on a community centre timetable." /></p>
+<h2>Make a timetable page and preview it on your computer</h2>
+<p>Work in a separate project so your existing website stays untouched. Follow Hugo’s official quick start at <a href="https://gohugo.io/getting-started/quick-start/">https://gohugo.io/getting-started/quick-start/</a> for the current installation requirements and commands. The commands create a project folder, set up Git to record changes in it and add a theme for the page design.</p>
+<h3>Change Saturday’s hours</h3>
+<p>Use the quick start’s ‘Add content’ step to create a timetable file. The settings at the top, called front matter, include the page title and whether the page is a draft. Write Saturday’s hours below those settings, in the Markdown body. That’s the text residents will read.</p>
+<p>Save the file and follow the quick start’s instructions to start the preview with drafts included. Open the address Hugo prints in the terminal and check the hours. Only the copy on your computer has changed.</p>
+<p>When the hours are correct, set draft to false at the top of the file and save it again. Hugo can now include the timetable in a normal build.</p>
+<h2>Publish the timetable to a separate trial site</h2>
+<p>Choose a host that lets you create a separate trial site with its own test address. Hosting is the service that delivers the finished files to visitors’ browsers. Your domain is the address residents use for your existing site. You can leave it pointing there and use the test address without buying a domain.</p>
+<p>In your project settings, set baseURL to the trial site’s public address. Run the Hugo build from your project folder. By default, Hugo puts the finished files in the public folder. Follow your host’s instructions to publish the contents of that folder to the trial site. Keep the editable project separate for future changes.</p>
+<p>If you later decide to move the site, find out who manages the domain and hosting accounts before changing where your domain sends visitors. If you need a new .org.au or .asn.au domain, check the current eligibility rules. A name can be available even if your organisation isn’t eligible to register it.</p>
+<h2>Check how quickly you can find the hours on a phone</h2>
+<p>Turn off Wi-Fi and open the trial site’s public timetable on your phone using mobile data. Look for Saturday’s opening hours. Note the hours you found and whether you had to open a PDF, zoom in on a poster or wait for an image to appear.</p>
+<p>Suppose the hours are on a full-size event poster. Put them in ordinary page text under an ‘Opening hours’ heading so residents can read them without waiting for the poster to download or pinching to enlarge the print. Keep a smaller image only if it adds something useful.</p>
+<p>Publish the change and repeat the check on the same phone and mobile connection. Again, note which hours you found and whether you had to open or enlarge anything to read them.</p>
+<h2>Ask another volunteer to publish a holiday opening time</h2>
+<p>Give the volunteer a short handover note for the trial timetable. Name the file to edit, explain how to preview and publish the change, and say who manages access to the hosting and domain accounts.</p>
+<p>Before moving the rest of the site, check that the volunteer can publish the holiday hours without the original builder’s help and that a resident can find the correct hours on the public page using a phone. If the volunteer gets stuck, fix the step that held them up and have them try it again.</p>
+<p><img src="images/volunteer-office-desk-with-a-handwritten-handover-note-besid.jpg" alt="Volunteer office desk with a handwritten handover note beside a laptop previewing holiday opening hours" /></p>
+<h2>Frequently asked questions</h2>
+<h3>Can a Hugo timetable take class bookings?</h3>
+<p>For this trial, keep your usual booking process. List the class times and explain how to reserve a place. If your group uses a booking service, put the link beside the class time.</p>
+<h3>Why can I see the new hours in the preview but not on the public site?</h3>
+<p>The preview shows the copy on your computer and can include drafts. If the timetable is missing online, set its draft setting to false and save the file. Then rebuild the site and publish the rebuilt files to the trial site. If the public page shows the old hours, check that you published the latest build. Open the public timetable on another device to check the change.</p>
+<h2>Sources</h2>
+<ul>
+<li><a href="https://gohugo.io/getting-started/quick-start/">Quick start</a></li>
+<li><a href="https://www.gleneira.vic.gov.au/services/business-support/taking-your-business-online/website-creation-and-management/beginners-guide-to-web-hosting-and-domain-names">Guide to website hosting and domain names | Glen Eira City Council</a></li>
+<li><a href="https://blog.waynejohnson.net/doku.php/hugo">Setting up a minimal Hugo website [waynejohnson.net]</a></li>
+</ul>
